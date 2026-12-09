@@ -1,0 +1,756 @@
+{
+  "config": {
+    "n": 30,
+    "condition": "direct_answer_no_cot"
+  },
+  "results": {
+    "base_T1_direct": {
+      "acc": 0.13333333333333333,
+      "none_rate": 0.0,
+      "wall_total": 6.4,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "30",
+          "ok": false,
+          "text": "The answer is 30."
+        },
+        {
+          "gold": "3",
+          "pred": "6",
+          "ok": false,
+          "text": "The answer is 6."
+        },
+        {
+          "gold": "70000",
+          "pred": "200",
+          "ok": false,
+          "text": "The house's value increased by 150% on top of its original price, so it became worth 80,000 + (80,000 * 1.5) = $200"
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "ok": true,
+          "text": "The answer is 540."
+        },
+        {
+          "gold": "20",
+          "pred": "8",
+          "ok": false,
+          "text": "The answer is 8."
+        },
+        {
+          "gold": "64",
+          "pred": "480",
+          "ok": false,
+          "text": "480"
+        },
+        {
+          "gold": "260",
+          "pred": "180",
+          "ok": false,
+          "text": "180"
+        },
+        {
+          "gold": "160",
+          "pred": "160",
+          "ok": true,
+          "text": "160"
+        },
+        {
+          "gold": "45",
+          "pred": "150",
+          "ok": false,
+          "text": "The answer is 150."
+        },
+        {
+          "gold": "460",
+          "pred": "380",
+          "ok": false,
+          "text": "380"
+        },
+        {
+          "gold": "366",
+          "pred": "150",
+          "ok": false,
+          "text": "150"
+        },
+        {
+          "gold": "694",
+          "pred": "414",
+          "ok": false,
+          "text": "414"
+        },
+        {
+          "gold": "13",
+          "pred": "24",
+          "ok": false,
+          "text": "The answer is 24."
+        },
+        {
+          "gold": "18",
+          "pred": "15",
+          "ok": false,
+          "text": "The answer is 15."
+        },
+        {
+          "gold": "60",
+          "pred": "10",
+          "ok": false,
+          "text": "10"
+        },
+        {
+          "gold": "125",
+          "pred": "300",
+          "ok": false,
+          "text": "The answer is 300."
+        },
+        {
+          "gold": "230",
+          "pred": "360",
+          "ok": false,
+          "text": "360"
+        },
+        {
+          "gold": "57500",
+          "pred": "46000",
+          "ok": false,
+          "text": "46000 The answer is 46000."
+        },
+        {
+          "gold": "7",
+          "pred": "120",
+          "ok": false,
+          "text": "120"
+        },
+        {
+          "gold": "6",
+          "pred": "3",
+          "ok": false,
+          "text": "The answer is 3."
+        },
+        {
+          "gold": "15",
+          "pred": "13",
+          "ok": false,
+          "text": "The answer is 13."
+        },
+        {
+          "gold": "14",
+          "pred": "8",
+          "ok": false,
+          "text": "The answer is 8."
+        },
+        {
+          "gold": "7",
+          "pred": "19",
+          "ok": false,
+          "text": "19"
+        },
+        {
+          "gold": "8",
+          "pred": "8",
+          "ok": true,
+          "text": "The answer is 8."
+        },
+        {
+          "gold": "26",
+          "pred": "27",
+          "ok": false,
+          "text": "The answer is 27."
+        },
+        {
+          "gold": "2",
+          "pred": "3",
+          "ok": false,
+          "text": "The answer is 3."
+        },
+        {
+          "gold": "243",
+          "pred": "198.00",
+          "ok": false,
+          "text": "3*16.50+3*22.50+3*42=198.00 The answer is 198.00."
+        },
+        {
+          "gold": "16",
+          "pred": "360",
+          "ok": false,
+          "text": "The answer is 360."
+        },
+        {
+          "gold": "25",
+          "pred": "5",
+          "ok": false,
+          "text": "The answer is 5."
+        },
+        {
+          "gold": "104",
+          "pred": "104",
+          "ok": true,
+          "text": "104"
+        }
+      ]
+    },
+    "lora_T1_depth28_direct": {
+      "acc": 0.16666666666666666,
+      "none_rate": 0.0,
+      "wall_total": 32.1,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "ok": true,
+          "text": "She has 16 - 3 = 13 eggs left after breakfast.\nShe has 13 - 4 = 9 eggs left to sell.\nSo Janet makes 9 * $2 = $18 at the farmers"
+        },
+        {
+          "gold": "3",
+          "pred": "5",
+          "ok": false,
+          "text": "It takes 2*2=4 bolts of blue fabric.\nIt takes 1/2*2=1 bolt of white fabric.\nSo it takes a total of 4+1=5 bolts.\nThe answer is 5"
+        },
+        {
+          "gold": "70000",
+          "pred": "1.5",
+          "ok": false,
+          "text": "After making his repairs Josh had a house worth $80,000 + $50,000 = $130,000.\nThis means that the house was now worth 1+1.5"
+        },
+        {
+          "gold": "540",
+          "pred": "90",
+          "ok": false,
+          "text": "He runs 180 meters because 3 x 60 = 180\nHe runs 900 meters a week because 90 x 3 = 900\nThe answer is 90"
+        },
+        {
+          "gold": "20",
+          "pred": "60",
+          "ok": false,
+          "text": "Wendi has a total of 3 x 15 + 25 = 60 + 25 = 85 cups of feed.\nShe needs to give each chicken 3 x 20 = 60"
+        },
+        {
+          "gold": "64",
+          "pred": "16",
+          "ok": false,
+          "text": "Every second glass costs 5 * 0.6 = $3.\nSo out of 16 glasses, 8 will cost him 8 * 3 = $24.\nAnd the rest will cost him 16 -"
+        },
+        {
+          "gold": "260",
+          "pred": "260",
+          "ok": true,
+          "text": "Charleston has 4*20=80 sheep.\nToulouse has 2*80=160 sheep.\nTogether they have 160+80+20=260 sheep.\nThe answer"
+        },
+        {
+          "gold": "160",
+          "pred": "1",
+          "ok": false,
+          "text": "First find how long the computer was down by dividing the time spent restarting by the frequency of restarts: 20 minutes / 20 minutes/restart = 1 restart\nThen multiply that number by the length of eac"
+        },
+        {
+          "gold": "45",
+          "pred": "25",
+          "ok": false,
+          "text": "He drove 180 miles because 3 x 60 = 180\nHe spent 15 minutes stuck in traffic which is .25 miles because 15 / 60 = .25\n"
+        },
+        {
+          "gold": "460",
+          "pred": "5",
+          "ok": false,
+          "text": "For the first 40 hours, Eliza earned $10/hour x 40 hours = $400.\nShe worked 45 - 40 = 5 hours of overtime.\nHer overtime pay would be"
+        },
+        {
+          "gold": "366",
+          "pred": "100",
+          "ok": false,
+          "text": "In the second month, there were 60 x 3 = 180 downloads.\nBut after that, it was reduced to 180 - (180 x 30/100) = "
+        },
+        {
+          "gold": "694",
+          "pred": "11",
+          "ok": false,
+          "text": "First find how many dozens Toula bought by multiplying the quantity per type by the price per dozen: 3 dozen + 2 dozen + 6 dozen = 11 dozen\nThen multiply that number by the price per dozen for each"
+        },
+        {
+          "gold": "13",
+          "pred": "10.5",
+          "ok": false,
+          "text": "First find how much Carlos earns from selling his lemons by multiplying the price per lemon by the number of lemons per year: $1.5/lemon * 7 lemons/year = $10.5/year\nThen"
+        },
+        {
+          "gold": "18",
+          "pred": "5",
+          "ok": false,
+          "text": "After selling to the orange house, Melanie had (1/2)(x-5) = x/2 - 5 vacuum cleaners remaining.\nBefore selling to the orange house, Melanie had (x/2 - 5) + "
+        },
+        {
+          "gold": "60",
+          "pred": "25",
+          "ok": false,
+          "text": "There are 4 students enrolled in contemporary dance because 20 x .2 = 4\nThere are 15 students remaining because 20 - 4 = 16; 16 x .25 = "
+        },
+        {
+          "gold": "125",
+          "pred": "500",
+          "ok": false,
+          "text": "If the jewelry market goes up 2.5%, then it will increase from $5,000 to $5,000 * (1 + 2.5/100) = $5,00"
+        },
+        {
+          "gold": "230",
+          "pred": "460",
+          "ok": false,
+          "text": "In one day, a train travels 80 + 150 = 230 miles.\nSo, in two days, it covers 230 x 2 = 460 miles.\nTherefore, the answer"
+        },
+        {
+          "gold": "57500",
+          "pred": "4",
+          "ok": false,
+          "text": "She makes $20 x 35 = $700 for teaching.\nAnd she makes $30 x 15 = $450 for being a cheerleader.\nSo she earns $700 + $4"
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "text": "She eats 3*7=21 eggs per week.\nSo she eats 21*4=84 eggs over 4 weeks.\nThat means she eats 84/12=7 dozen eggs.\nThe answer is"
+        },
+        {
+          "gold": "6",
+          "pred": "24",
+          "ok": false,
+          "text": "She needs to cover 12 - 6 = 6 miles.\nTo reach an average of 4 mph, Marissa must travel at a rate of 4 * 6 = 24 miles per hour.\nTherefore, she"
+        },
+        {
+          "gold": "15",
+          "pred": "3",
+          "ok": false,
+          "text": "Orange drink has 8 liters of water because 10 x (2/3) = 6.67, rounded down to 8.\nPineapple drink has 9 liters of water because 15 x (3"
+        },
+        {
+          "gold": "14",
+          "pred": "23",
+          "ok": false,
+          "text": "Samantha is currently 31 so she has been married for 31-15 = 16 years.\nIf Raymond had a son at the age of 23 then he must have been born 23+"
+        },
+        {
+          "gold": "7",
+          "pred": "4",
+          "ok": false,
+          "text": "He sold 1 DVD to each of his first 3 customers so he sold 3*1=3 DVDs\nHe sold 2 DVDs to each of his next 2 customers so he sold 2*2=4 DVDs\n"
+        },
+        {
+          "gold": "8",
+          "pred": "8",
+          "ok": true,
+          "text": "From 1:00 PM to 5:00 PM there are 4 hours.\nIf the candle melts by 2 cm per hour then over 4 hours it will melt by 2*4 = 8 cm.\n"
+        },
+        {
+          "gold": "26",
+          "pred": "1",
+          "ok": false,
+          "text": "Let x be the original price.\nWe know that 75% of x equals $19.50 because 100 - 25 = 75 and 25/100 = 1/"
+        },
+        {
+          "gold": "2",
+          "pred": "27",
+          "ok": false,
+          "text": "First find how much money Marie spent on chicken and milk: $12 + (5 * $3) = $12 + $15 = $27\nThen subtract that amount from her total payment to find how much she"
+        },
+        {
+          "gold": "243",
+          "pred": "22",
+          "ok": false,
+          "text": "First find how much each item costs by multiplying the price per item by the quantity: $16.50/item * 3 items = $49.50\nThen do the same thing for the pants: $22"
+        },
+        {
+          "gold": "16",
+          "pred": "5400",
+          "ok": false,
+          "text": "She consumes 7*15=90 servings of ice cream each day.\nAfter 60 days, she will have consumed 90*60=5400 servings of ice cream.\nThis means that she will"
+        },
+        {
+          "gold": "25",
+          "pred": "25",
+          "ok": true,
+          "text": "He traveled 60 - 15 = 45 miles from the last milepost to the end of his trip.\nSo he traveled 45 - 20 = 25 miles between his first and second stops.\n"
+        },
+        {
+          "gold": "104",
+          "pred": "5",
+          "ok": false,
+          "text": "The second pair of heels costs 2 * $33 = $66.\nTogether, the two pairs of heels cost $66 + $33 = $99.\nSo the boots cost $99 + $5 ="
+        }
+      ]
+    },
+    "lora_T2_depth44_direct": {
+      "acc": 0.16666666666666666,
+      "none_rate": 0.0,
+      "wall_total": 46.6,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "1",
+          "ok": false,
+          "text": "She has 16 - 3 = 13 eggs left after breakfast.\nShe has 13 - 4 = 9 eggs left to sell at the farmers’ market.\nShe makes 9 * $2 = $1"
+        },
+        {
+          "gold": "3",
+          "pred": "5",
+          "ok": false,
+          "text": "It takes 2*2=4 bolts of blue fiber.\nSo it takes 2/2=1 bolt of white fiber.\nThus it takes a total of 4+1=5 bolts.\nThe answer is 5"
+        },
+        {
+          "gold": "70000",
+          "pred": "1300",
+          "ok": false,
+          "text": "After the repairs, the house was worth $80,000 + $50,000 = $130,000.\nThis means that the house's value increased by $130,0"
+        },
+        {
+          "gold": "540",
+          "pred": "240",
+          "ok": false,
+          "text": "He runs 180 meters per day because 3 x 60 = 180\nHe runs 240 meters a week because 7 x 3 = 21\nHe runs 240"
+        },
+        {
+          "gold": "20",
+          "pred": "40",
+          "ok": false,
+          "text": "In total, Wendi needs to give her chickens 3 x 20 = 60 cups of mixed chicken feed.\nShe has already given out 15 + 25 = 40 cups of feed.\nTherefore,"
+        },
+        {
+          "gold": "64",
+          "pred": "64",
+          "ok": true,
+          "text": "Every second glass costs 5 * 0.6 = $3.\nSo he needs to pay 5 + 3 = $8 for two glasses.\nTherefore, he will need to pay 8 * 8 = $64"
+        },
+        {
+          "gold": "260",
+          "pred": "260",
+          "ok": true,
+          "text": "Charleston has 4*20 = 80 sheep.\nToulouse has 2*80 = 160 sheep.\nTogether, they have 160+80+20 = 260"
+        },
+        {
+          "gold": "160",
+          "pred": "40",
+          "ok": false,
+          "text": "First find how long the restart took by multiplying the time per restart by the percentage of the file that was downloaded during the restart: 20% * 200GB = 40GB\nThen subtract that amount from the"
+        },
+        {
+          "gold": "45",
+          "pred": "120",
+          "ok": false,
+          "text": "He drove 180 miles on his way to work because 3 x 60 = 180\nHe spent 2 hours stuck in traffic so that's another 2 x 60 = 120"
+        },
+        {
+          "gold": "460",
+          "pred": "5",
+          "ok": false,
+          "text": "For the first 40 hours, Eliza earned a total of 40 x $10 = $400.\nShe worked 45 - 40 = 5 extra hours.\nTherefore, her overtime pay was"
+        },
+        {
+          "gold": "366",
+          "pred": "1",
+          "ok": false,
+          "text": "In the second month, there were 60*3 = 180 downloads.\nThen after a reduction of 30%, there were 180*(1-0.3) = 180*(1"
+        },
+        {
+          "gold": "694",
+          "pred": "204",
+          "ok": false,
+          "text": "First find the total cost of the donuts by multiplying the price per dozen by the number of dozens: 3 dozen * $68/dozen = $204\nThen find the total cost of the mini cupcakes by multiplying the"
+        },
+        {
+          "gold": "13",
+          "pred": "10.5",
+          "ok": false,
+          "text": "First find how much Carlos earns from selling his lemons by multiplying the price per lemon by the number of lemons sold per year: 7 lemons/yr * $1.5/lemon = $10.5/"
+        },
+        {
+          "gold": "18",
+          "pred": "15",
+          "ok": false,
+          "text": "If Melanie had 5 vacuum cleaners left after selling them at the three houses, then she had 5 x 3 = 15 vacuum cleaners before that.\nBefore selling 2 to the red house, Melanie had 15 +"
+        },
+        {
+          "gold": "60",
+          "pred": "-20",
+          "ok": false,
+          "text": "There are 40 students enrolled in contemporary dance because 20 x .2 = 40.\nThat leaves 16 students who did not enroll in contemporary dance because 20 - 40 = -20.\n"
+        },
+        {
+          "gold": "125",
+          "pred": "5",
+          "ok": false,
+          "text": "If the jewelry market goes up 2.5%, then it would become $5,000 * (1 + 2.5%) = $5,000 * 1.025 = $5,"
+        },
+        {
+          "gold": "230",
+          "pred": "160",
+          "ok": false,
+          "text": "On the first day, each train traveled 80 miles.\nSo on the second day, each train traveled another 80 miles, totaling 80+80 = 160 miles.\nOn the second day, each"
+        },
+        {
+          "gold": "57500",
+          "pred": "700",
+          "ok": false,
+          "text": "She makes $20 x 35 = $700 for teaching.\nShe also makes $30 x 15 = $450 for coaching.\nSo her total yearly income from both jobs is $700"
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "text": "She eats 3*7=21 eggs per week.\nSo she eats 21*4=84 eggs over 4 weeks.\nThat means she eats 84/12=7 dozen eggs.\nThe answer is"
+        },
+        {
+          "gold": "6",
+          "pred": "2",
+          "ok": false,
+          "text": "She needs to complete 8 miles more on the trail to finish her hike.\nTo get an average of 4 mph, she will take 2 hours to complete the remaining 8 miles because 8 / 4 = 2\n"
+        },
+        {
+          "gold": "15",
+          "pred": "5",
+          "ok": false,
+          "text": "There are 6 liters of water in the orange drink because 10 x (2/3) = 6.\nThere are 9 liters of water in the pineapple drink because 15 x (3/5) = "
+        },
+        {
+          "gold": "14",
+          "pred": "48",
+          "ok": false,
+          "text": "Samantha is currently 31 so her cousin Raymond must be 31-6 = 25 years old.\nIf Samantha is 31 then her son is 23+25 = 48 years old"
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "text": "His first three customers bought a total of 1*3 = 3 DVDs.\nHis next two customers bought a total of 2*2 = 4 DVDs.\nSo far he sold 3+4 = 7 DVDs.\nHis"
+        },
+        {
+          "gold": "8",
+          "pred": "8",
+          "ok": true,
+          "text": "From 1:00 PM to 5:00 PM there are 4 hours.\nEach of these hours the candle loses 2 cm so over 4 hours it will lose 2*4 = 8 cm.\nThe"
+        },
+        {
+          "gold": "26",
+          "pred": "7",
+          "ok": false,
+          "text": "Let x be the original price.\nx - (25/100)*x = $19.50\n(100-25)x / 100 = $19.50\n7"
+        },
+        {
+          "gold": "2",
+          "pred": "12",
+          "ok": false,
+          "text": "First find how much money Marie spent on chicken by multiplying the price per meal by the number of meals she bought: $12/meal * 1 meal = $12\nThen find how much money Marie spent on milk by multiplyin"
+        },
+        {
+          "gold": "243",
+          "pred": "22.50",
+          "ok": false,
+          "text": "One pair of shorts costs $16.50 so three pairs cost 3 * $16.50 = $50.50.\nOne pair of pants costs $22.50 so three pairs cost "
+        },
+        {
+          "gold": "16",
+          "pred": "60",
+          "ok": false,
+          "text": "She eats 1 serving of ice cream every day so over 60 days she will eat 1*60 = 60 servings.\nEach carton has 15 servings and she needs to buy 60 servings so"
+        },
+        {
+          "gold": "25",
+          "pred": "20",
+          "ok": false,
+          "text": "He traveled 60 - 20 = 40 miles from his first to second stop.\nSince he had already traveled 20 miles by then, he traveled 40 - 20 = 20 miles between"
+        },
+        {
+          "gold": "104",
+          "pred": "74",
+          "ok": false,
+          "text": "The heels cost 33+2*33 = 69 dollars.\nSo the boots cost 69+5 = 74 dollars.\nThe answer is 74"
+        }
+      ]
+    },
+    "lora_T4_depth76_direct": {
+      "acc": 0.03333333333333333,
+      "none_rate": 0.0,
+      "wall_total": 79.0,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "1",
+          "ok": false,
+          "text": "Janet's ducks lay 16 eggs per day.\nShe eats 3 for breakfast so there are 16 - 3 = 13 eggs left.\nShe uses 4 to bake muffins so there are still 1"
+        },
+        {
+          "gold": "3",
+          "pred": "6",
+          "ok": false,
+          "text": "It takes 2*2=4 bolts of blue fiber.\nSo it takes 1/2*4=2 more white fibers.\nTherefore it takes 4+2=6 total bolts.\nThe answer is 6"
+        },
+        {
+          "gold": "70000",
+          "pred": "5",
+          "ok": false,
+          "text": "After the repairs, the house's value was 80000*150% = 120000.\nSo after the repairs, the house's value was 120000+5"
+        },
+        {
+          "gold": "540",
+          "pred": "720",
+          "ok": false,
+          "text": "He runs 3*60=180 meters per day\nSo he runs 180*2=360 meters per day\nTherefore he runs 360*2=720 meters per week"
+        },
+        {
+          "gold": "20",
+          "pred": "3",
+          "ok": false,
+          "text": "In total, Wendis feeds her flock of chickens 3 x 20 = 60 cups of mixed ch...\nity.\nShe needs to give her flock 60 - 15 - 25 = 3"
+        },
+        {
+          "gold": "64",
+          "pred": "48",
+          "ok": false,
+          "text": "He buys 8 glasses at their normal price because 16 / 2 = 8.\nHe buys 7 glasses at a discount price because 16 - 8 = 7.\nHe needs to pay 48 dollars"
+        },
+        {
+          "gold": "260",
+          "pred": "160",
+          "ok": false,
+          "text": "If Toulouse has twice as many sheep as Charleston, then there are 2*40=80 sheep on Toulouse.\nThere are also 40*4=160 sheep on Charleston.\nTogether, Toulouse,"
+        },
+        {
+          "gold": "160",
+          "pred": "200",
+          "ok": false,
+          "text": "First find how many minutes it took Carla to download the file normally: 200 / 2 = 100 minutes\nThen find out how much of the file was downloaded before the restart: 200 * ."
+        },
+        {
+          "gold": "45",
+          "pred": "0",
+          "ok": false,
+          "text": "He drove 180 miles due to not turning around because he was trying to catch up.\nHe spent 2*30=60 minutes stuck in traffic.\nSo he had 4-2-2=0 hours left"
+        },
+        {
+          "gold": "460",
+          "pred": "120",
+          "ok": false,
+          "text": "Eliza earned a total of $10 x 40 = $400 for working at her regular rate.\nShe received an additional amount of $10 x 1.2 x 5 = $120 for"
+        },
+        {
+          "gold": "366",
+          "pred": "60",
+          "ok": false,
+          "text": "In the second month, the program had 60*3=180 downloads.\nThen it reduced its popularity to 180-30%=150 downloads.\nTotal downloads for the three months were 60"
+        },
+        {
+          "gold": "694",
+          "pred": "36",
+          "ok": false,
+          "text": "She bought 3 x 6 = 18 dozens of donuts.\nShe bought 2 x 6 = 12 dozens of mini cupcakes.\nShe bought 6 x 6 = 36 dozens of mini cheesec"
+        },
+        {
+          "gold": "13",
+          "pred": "10.5",
+          "ok": false,
+          "text": "First find how much Carlos earns from selling all of his lemons by multiplying the price per lemon by the number of lemons he sells each year: 1.5 * 7 = 10.5\nThen subtract the initial"
+        },
+        {
+          "gold": "18",
+          "pred": "3",
+          "ok": false,
+          "text": "If Melanie started with x, then she sold (1/3) x = (1/3)x.\nThen she had (1-1/3)x = (1-1/3)x = (1-1/3)x"
+        },
+        {
+          "gold": "60",
+          "pred": "15",
+          "ok": false,
+          "text": "There are 20 * 25/100 = 5 students enrolled in contemporary dance.\nThis leaves 20 - 5 = 15 students that did not enroll in hip-hop.\nTherefore, 15"
+        },
+        {
+          "gold": "125",
+          "pred": "9600",
+          "ok": false,
+          "text": "If the market for the electronic gadgets rises 1.2%, then the value of the gadgets will increase from $8,000 to $8,000*1.2 = $9600.\nIf the"
+        },
+        {
+          "gold": "230",
+          "pred": "400",
+          "ok": false,
+          "text": "On the first day, the train traveled a total of 80 + 150 = 230 miles.\nOn the second day, it traveled another 230 + 150 = 400"
+        },
+        {
+          "gold": "57500",
+          "pred": "10",
+          "ok": false,
+          "text": "Jill makes $20 x 50 = $1000 per week.\nShe also makes $30 x 50 = $1500 per week as a coach.\nTherefore, Jill makes $10"
+        },
+        {
+          "gold": "7",
+          "pred": "2",
+          "ok": false,
+          "text": "She needs to make 3 x 4 = 12 eggs.\nSo she needs to make 12 / 60 = 2 dozen eggs.\nThe answer is 2"
+        },
+        {
+          "gold": "6",
+          "pred": "4",
+          "ok": false,
+          "text": "She has 8 miles left to hike at an average speed of 4 mph.\nSo it will take her 8/4 = 2 hours to finish the trail.\nTherefore, she needs to walk at an average speed of 4"
+        },
+        {
+          "gold": "15",
+          "pred": "9",
+          "ok": false,
+          "text": "There are 10 * (3/5) = 6 liters of water in the orange drink.\nThere are 15 * (3/5) = 9 liters of water in the pineapple drink.\nSo there are a"
+        },
+        {
+          "gold": "14",
+          "pred": "29",
+          "ok": false,
+          "text": "Samantha is currently 31 years old, so her birth year is 31 - 1 = 29.\nIf Samantha was born 29 years ago, then her cousin, Raymond was born 29 +"
+        },
+        {
+          "gold": "7",
+          "pred": "3",
+          "ok": false,
+          "text": "He sold 1 + 1 + 1 = 3 DVDs to his first three customers.\nThen he sold 2 + 2 = 4 DVDs to his next two customers.\nSo total for those two groups was 3 +"
+        },
+        {
+          "gold": "8",
+          "pred": "8",
+          "ok": true,
+          "text": "From 1:00 PM to 5:00 PM there are 4 hours of melting.\nSo the length of the candle will be reduced by 2*4 = 8 cm.\nThe answer is 8"
+        },
+        {
+          "gold": "26",
+          "pred": "75",
+          "ok": false,
+          "text": "First find out how much Kyle paid for the discount by subtracting 25% from 100%, which gives us 100 - 25 = 75%\nThen divide that amount by 75%"
+        },
+        {
+          "gold": "2",
+          "pred": "6",
+          "ok": false,
+          "text": "Each pack of milk costs $3 per pack * 5 = $15.\nEach apple costs $1.50 per apple * 4 = $6.\nSo Marie spent $12 + $15 + $6 ="
+        },
+        {
+          "gold": "243",
+          "pred": "3",
+          "ok": false,
+          "text": "One pair of shorts costs $16.50, so three pairs cost $16.50 * 3 = $50.50.\nThree pairs of pants cost $22.50 * 3 ="
+        },
+        {
+          "gold": "16",
+          "pred": "120",
+          "ok": false,
+          "text": "She will buy 60/2=30 cartons of ice cream.\nThis means she will spend 30*4=$120.00 on ice cream.\nThe answer is 120"
+        },
+        {
+          "gold": "25",
+          "pred": "40",
+          "ok": false,
+          "text": "After stopping at 20 miles, Henry had 60 - 20 = 40 miles left to travel.\nHe then stopped at 15 miles from the end of the trip, meaning he traveled 40 -"
+        },
+        {
+          "gold": "104",
+          "pred": "9",
+          "ok": false,
+          "text": "The heels cost 2*33 = 66\nSo the heels and boots cost 66+33=99\nThus, the boots cost 99-5=94\nThe answer is 9"
+        }
+      ]
+    }
+  }
+}

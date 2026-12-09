@@ -1,0 +1,664 @@
+{
+  "config": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "n_problems": 30,
+    "n_streams": 16,
+    "max_new_tokens": 320,
+    "temperature": 0.8,
+    "offset": 0,
+    "tag": "_v21"
+  },
+  "modes": {
+    "greedy": {
+      "acc": 0.4666666666666667,
+      "wall_total": 95.9,
+      "mean_steps": 147.13333333333333,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "ok": true,
+          "steps": 92,
+          "wall": 2.39
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "ok": true,
+          "steps": 44,
+          "wall": 0.97
+        },
+        {
+          "gold": "70000",
+          "pred": "120000",
+          "ok": false,
+          "steps": 146,
+          "wall": 3.12
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "ok": true,
+          "steps": 33,
+          "wall": 0.7
+        },
+        {
+          "gold": "20",
+          "pred": "25",
+          "ok": false,
+          "steps": 320,
+          "wall": 6.78
+        },
+        {
+          "gold": "64",
+          "pred": "29",
+          "ok": false,
+          "steps": 306,
+          "wall": 6.42
+        },
+        {
+          "gold": "260",
+          "pred": "160",
+          "ok": false,
+          "steps": 9,
+          "wall": 0.19
+        },
+        {
+          "gold": "160",
+          "pred": "180",
+          "ok": false,
+          "steps": 303,
+          "wall": 6.38
+        },
+        {
+          "gold": "45",
+          "pred": "100",
+          "ok": false,
+          "steps": 9,
+          "wall": 0.19
+        },
+        {
+          "gold": "460",
+          "pred": "460",
+          "ok": true,
+          "steps": 198,
+          "wall": 4.17
+        },
+        {
+          "gold": "366",
+          "pred": "348",
+          "ok": false,
+          "steps": 90,
+          "wall": 1.9
+        },
+        {
+          "gold": "694",
+          "pred": "694",
+          "ok": true,
+          "steps": 114,
+          "wall": 2.43
+        },
+        {
+          "gold": "13",
+          "pred": "9",
+          "ok": false,
+          "steps": 320,
+          "wall": 6.76
+        },
+        {
+          "gold": "18",
+          "pred": "7",
+          "ok": false,
+          "steps": 320,
+          "wall": 6.95
+        },
+        {
+          "gold": "60",
+          "pred": "35",
+          "ok": false,
+          "steps": 8,
+          "wall": 0.17
+        },
+        {
+          "gold": "125",
+          "pred": "125",
+          "ok": true,
+          "steps": 269,
+          "wall": 5.74
+        },
+        {
+          "gold": "230",
+          "pred": "240",
+          "ok": false,
+          "steps": 18,
+          "wall": 0.37
+        },
+        {
+          "gold": "57500",
+          "pred": "57500",
+          "ok": true,
+          "steps": 139,
+          "wall": 3.12
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "steps": 140,
+          "wall": 3.67
+        },
+        {
+          "gold": "6",
+          "pred": "4",
+          "ok": false,
+          "steps": 74,
+          "wall": 2.31
+        },
+        {
+          "gold": "15",
+          "pred": "8",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.03
+        },
+        {
+          "gold": "14",
+          "pred": "2",
+          "ok": false,
+          "steps": 94,
+          "wall": 2.01
+        },
+        {
+          "gold": "7",
+          "pred": "11",
+          "ok": false,
+          "steps": 8,
+          "wall": 0.17
+        },
+        {
+          "gold": "8",
+          "pred": "00",
+          "ok": false,
+          "steps": 27,
+          "wall": 0.57
+        },
+        {
+          "gold": "26",
+          "pred": "26",
+          "ok": true,
+          "steps": 151,
+          "wall": 3.2
+        },
+        {
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "steps": 155,
+          "wall": 3.29
+        },
+        {
+          "gold": "243",
+          "pred": "243",
+          "ok": true,
+          "steps": 162,
+          "wall": 3.41
+        },
+        {
+          "gold": "16",
+          "pred": "16",
+          "ok": true,
+          "steps": 312,
+          "wall": 6.6
+        },
+        {
+          "gold": "25",
+          "pred": "25",
+          "ok": true,
+          "steps": 107,
+          "wall": 2.25
+        },
+        {
+          "gold": "104",
+          "pred": "104",
+          "ok": true,
+          "steps": 126,
+          "wall": 2.65
+        }
+      ]
+    },
+    "bon": {
+      "acc": 0.7,
+      "wall_total": 182.7,
+      "mean_steps": 260.73333333333335,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "ok": true,
+          "steps": 311,
+          "wall": 7.29
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "ok": true,
+          "steps": 103,
+          "wall": 2.4
+        },
+        {
+          "gold": "70000",
+          "pred": "65000",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.41
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "ok": true,
+          "steps": 155,
+          "wall": 3.69
+        },
+        {
+          "gold": "20",
+          "pred": "20",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.76
+        },
+        {
+          "gold": "64",
+          "pred": "64",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.44
+        },
+        {
+          "gold": "260",
+          "pred": "260",
+          "ok": true,
+          "steps": 197,
+          "wall": 4.59
+        },
+        {
+          "gold": "160",
+          "pred": "260",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.48
+        },
+        {
+          "gold": "45",
+          "pred": "40",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.43
+        },
+        {
+          "gold": "460",
+          "pred": "460",
+          "ok": true,
+          "steps": 280,
+          "wall": 6.5
+        },
+        {
+          "gold": "366",
+          "pred": "366",
+          "ok": true,
+          "steps": 216,
+          "wall": 5.03
+        },
+        {
+          "gold": "694",
+          "pred": "694",
+          "ok": true,
+          "steps": 166,
+          "wall": 3.83
+        },
+        {
+          "gold": "13",
+          "pred": "12",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.43
+        },
+        {
+          "gold": "18",
+          "pred": "18",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.48
+        },
+        {
+          "gold": "60",
+          "pred": "60",
+          "ok": true,
+          "steps": 280,
+          "wall": 6.73
+        },
+        {
+          "gold": "125",
+          "pred": "125",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.39
+        },
+        {
+          "gold": "230",
+          "pred": "230",
+          "ok": true,
+          "steps": 121,
+          "wall": 2.76
+        },
+        {
+          "gold": "57500",
+          "pred": "57500",
+          "ok": true,
+          "steps": 313,
+          "wall": 7.14
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "steps": 252,
+          "wall": 5.86
+        },
+        {
+          "gold": "6",
+          "pred": "4",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.46
+        },
+        {
+          "gold": "15",
+          "pred": "15",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.47
+        },
+        {
+          "gold": "14",
+          "pred": "8",
+          "ok": false,
+          "steps": 232,
+          "wall": 5.39
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "steps": 218,
+          "wall": 5.09
+        },
+        {
+          "gold": "8",
+          "pred": "4",
+          "ok": false,
+          "steps": 283,
+          "wall": 6.54
+        },
+        {
+          "gold": "26",
+          "pred": "26",
+          "ok": true,
+          "steps": 213,
+          "wall": 5.06
+        },
+        {
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.59
+        },
+        {
+          "gold": "243",
+          "pred": "243",
+          "ok": true,
+          "steps": 305,
+          "wall": 7.13
+        },
+        {
+          "gold": "16",
+          "pred": "16.00",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.46
+        },
+        {
+          "gold": "25",
+          "pred": "40",
+          "ok": false,
+          "steps": 175,
+          "wall": 4.08
+        },
+        {
+          "gold": "104",
+          "pred": "104",
+          "ok": true,
+          "steps": 162,
+          "wall": 3.8
+        }
+      ]
+    },
+    "pfpr": {
+      "acc": 0.5333333333333333,
+      "wall_total": 169.2,
+      "mean_steps": 238.4,
+      "rows": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "ok": true,
+          "steps": 160,
+          "wall": 3.95
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "ok": true,
+          "steps": 96,
+          "wall": 2.27
+        },
+        {
+          "gold": "70000",
+          "pred": "10",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.52
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "ok": true,
+          "steps": 96,
+          "wall": 2.24
+        },
+        {
+          "gold": "20",
+          "pred": "2",
+          "ok": false,
+          "steps": 208,
+          "wall": 4.87
+        },
+        {
+          "gold": "64",
+          "pred": "78",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.53
+        },
+        {
+          "gold": "260",
+          "pred": "260",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.48
+        },
+        {
+          "gold": "160",
+          "pred": "120",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.49
+        },
+        {
+          "gold": "45",
+          "pred": "5000",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.42
+        },
+        {
+          "gold": "460",
+          "pred": "460",
+          "ok": true,
+          "steps": 112,
+          "wall": 2.61
+        },
+        {
+          "gold": "366",
+          "pred": "366",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.51
+        },
+        {
+          "gold": "694",
+          "pred": "694",
+          "ok": true,
+          "steps": 160,
+          "wall": 3.85
+        },
+        {
+          "gold": "13",
+          "pred": "13",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.77
+        },
+        {
+          "gold": "18",
+          "pred": "36",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.5
+        },
+        {
+          "gold": "60",
+          "pred": "20",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.56
+        },
+        {
+          "gold": "125",
+          "pred": "221",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.5
+        },
+        {
+          "gold": "230",
+          "pred": "230",
+          "ok": true,
+          "steps": 96,
+          "wall": 2.27
+        },
+        {
+          "gold": "57500",
+          "pred": "57500",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.46
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "steps": 192,
+          "wall": 4.61
+        },
+        {
+          "gold": "6",
+          "pred": "6",
+          "ok": true,
+          "steps": 112,
+          "wall": 2.74
+        },
+        {
+          "gold": "15",
+          "pred": "14.4",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.54
+        },
+        {
+          "gold": "14",
+          "pred": "8",
+          "ok": false,
+          "steps": 112,
+          "wall": 2.6
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.53
+        },
+        {
+          "gold": "8",
+          "pred": "4",
+          "ok": false,
+          "steps": 96,
+          "wall": 2.25
+        },
+        {
+          "gold": "26",
+          "pred": "26",
+          "ok": true,
+          "steps": 320,
+          "wall": 7.67
+        },
+        {
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "steps": 128,
+          "wall": 3.44
+        },
+        {
+          "gold": "243",
+          "pred": "243.00",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.7
+        },
+        {
+          "gold": "16",
+          "pred": "16.00",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.63
+        },
+        {
+          "gold": "25",
+          "pred": "5",
+          "ok": false,
+          "steps": 320,
+          "wall": 7.4
+        },
+        {
+          "gold": "104",
+          "pred": "104",
+          "ok": true,
+          "steps": 144,
+          "wall": 3.31
+        }
+      ]
+    }
+  }
+}

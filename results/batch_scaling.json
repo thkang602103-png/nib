@@ -1,0 +1,51 @@
+[
+  {
+    "batch": 1,
+    "wall_s": 2.71,
+    "tok_per_s_per_stream": 47.3,
+    "aggregate_tok_per_s": 47,
+    "time_ratio_vs_b1": 1.0
+  },
+  {
+    "batch": 2,
+    "wall_s": 2.71,
+    "tok_per_s_per_stream": 47.3,
+    "aggregate_tok_per_s": 94,
+    "time_ratio_vs_b1": 1.0
+  },
+  {
+    "batch": 4,
+    "wall_s": 2.69,
+    "tok_per_s_per_stream": 47.6,
+    "aggregate_tok_per_s": 190,
+    "time_ratio_vs_b1": 0.993
+  },
+  {
+    "batch": 8,
+    "wall_s": 2.78,
+    "tok_per_s_per_stream": 46.0,
+    "aggregate_tok_per_s": 368,
+    "time_ratio_vs_b1": 1.026
+  },
+  {
+    "batch": 16,
+    "wall_s": 2.81,
+    "tok_per_s_per_stream": 45.5,
+    "aggregate_tok_per_s": 728,
+    "time_ratio_vs_b1": 1.037
+  },
+  {
+    "batch": 32,
+    "wall_s": 3.04,
+    "tok_per_s_per_stream": 42.1,
+    "aggregate_tok_per_s": 1349,
+    "time_ratio_vs_b1": 1.122
+  },
+  {
+    "batch": 64,
+    "wall_s": 3.16,
+    "tok_per_s_per_stream": 40.5,
+    "aggregate_tok_per_s": 2592,
+    "time_ratio_vs_b1": 1.166
+  }
+]

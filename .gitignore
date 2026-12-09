@@ -1,0 +1,5 @@
+ckpt*/
+looped/ckpt*/
+__pycache__/
+*.safetensors
+results/*.jsonl

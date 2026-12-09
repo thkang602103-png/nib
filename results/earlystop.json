@@ -1,0 +1,436 @@
+{
+  "bon_noearly": {
+    "acc": 0.6666666666666666,
+    "wall_total": 189.6,
+    "mean_steps": 262.46666666666664,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "18",
+        "ok": true,
+        "steps": 216,
+        "wall": 5.72
+      },
+      {
+        "gold": "3",
+        "pred": "3",
+        "ok": true,
+        "steps": 97,
+        "wall": 2.34
+      },
+      {
+        "gold": "70000",
+        "pred": "70000",
+        "ok": true,
+        "steps": 320,
+        "wall": 8.11
+      },
+      {
+        "gold": "540",
+        "pred": "540",
+        "ok": true,
+        "steps": 201,
+        "wall": 5.0
+      },
+      {
+        "gold": "20",
+        "pred": "20",
+        "ok": true,
+        "steps": 319,
+        "wall": 8.12
+      },
+      {
+        "gold": "64",
+        "pred": "64",
+        "ok": true,
+        "steps": 320,
+        "wall": 7.6
+      },
+      {
+        "gold": "260",
+        "pred": "260",
+        "ok": true,
+        "steps": 238,
+        "wall": 5.64
+      },
+      {
+        "gold": "160",
+        "pred": "100",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.59
+      },
+      {
+        "gold": "45",
+        "pred": "50",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.89
+      },
+      {
+        "gold": "460",
+        "pred": "460",
+        "ok": true,
+        "steps": 302,
+        "wall": 7.44
+      },
+      {
+        "gold": "366",
+        "pred": "366",
+        "ok": true,
+        "steps": 211,
+        "wall": 4.98
+      },
+      {
+        "gold": "694",
+        "pred": "694",
+        "ok": true,
+        "steps": 234,
+        "wall": 5.48
+      },
+      {
+        "gold": "13",
+        "pred": "12",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.52
+      },
+      {
+        "gold": "18",
+        "pred": "18",
+        "ok": true,
+        "steps": 320,
+        "wall": 7.53
+      },
+      {
+        "gold": "60",
+        "pred": "60",
+        "ok": true,
+        "steps": 286,
+        "wall": 6.71
+      },
+      {
+        "gold": "125",
+        "pred": "2971",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.52
+      },
+      {
+        "gold": "230",
+        "pred": "230",
+        "ok": true,
+        "steps": 180,
+        "wall": 4.17
+      },
+      {
+        "gold": "57500",
+        "pred": "57500",
+        "ok": true,
+        "steps": 320,
+        "wall": 7.53
+      },
+      {
+        "gold": "7",
+        "pred": "7",
+        "ok": true,
+        "steps": 257,
+        "wall": 6.0
+      },
+      {
+        "gold": "6",
+        "pred": "4",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.95
+      },
+      {
+        "gold": "15",
+        "pred": "44",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.65
+      },
+      {
+        "gold": "14",
+        "pred": "2",
+        "ok": false,
+        "steps": 245,
+        "wall": 5.75
+      },
+      {
+        "gold": "7",
+        "pred": "7",
+        "ok": true,
+        "steps": 217,
+        "wall": 5.35
+      },
+      {
+        "gold": "8",
+        "pred": "00",
+        "ok": false,
+        "steps": 161,
+        "wall": 3.85
+      },
+      {
+        "gold": "26",
+        "pred": "26",
+        "ok": true,
+        "steps": 163,
+        "wall": 3.89
+      },
+      {
+        "gold": "2",
+        "pred": "2",
+        "ok": true,
+        "steps": 262,
+        "wall": 6.16
+      },
+      {
+        "gold": "243",
+        "pred": "243",
+        "ok": true,
+        "steps": 176,
+        "wall": 4.27
+      },
+      {
+        "gold": "16",
+        "pred": "16.00",
+        "ok": false,
+        "steps": 312,
+        "wall": 7.33
+      },
+      {
+        "gold": "25",
+        "pred": "5",
+        "ok": false,
+        "steps": 277,
+        "wall": 6.49
+      },
+      {
+        "gold": "104",
+        "pred": "104",
+        "ok": true,
+        "steps": 320,
+        "wall": 8.04
+      }
+    ]
+  },
+  "bon_early": {
+    "acc": 0.6333333333333333,
+    "wall_total": 144.7,
+    "mean_steps": 199.8,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "18",
+        "ok": true,
+        "steps": 144,
+        "wall": 3.68
+      },
+      {
+        "gold": "3",
+        "pred": "3",
+        "ok": true,
+        "steps": 96,
+        "wall": 2.41
+      },
+      {
+        "gold": "70000",
+        "pred": "120000",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.81
+      },
+      {
+        "gold": "540",
+        "pred": "540",
+        "ok": true,
+        "steps": 96,
+        "wall": 2.4
+      },
+      {
+        "gold": "20",
+        "pred": "20",
+        "ok": true,
+        "steps": 144,
+        "wall": 3.69
+      },
+      {
+        "gold": "64",
+        "pred": "64",
+        "ok": true,
+        "steps": 254,
+        "wall": 6.23
+      },
+      {
+        "gold": "260",
+        "pred": "260",
+        "ok": true,
+        "steps": 289,
+        "wall": 7.4
+      },
+      {
+        "gold": "160",
+        "pred": "100",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.61
+      },
+      {
+        "gold": "45",
+        "pred": "50",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.61
+      },
+      {
+        "gold": "460",
+        "pred": "460",
+        "ok": true,
+        "steps": 128,
+        "wall": 3.06
+      },
+      {
+        "gold": "366",
+        "pred": "366",
+        "ok": true,
+        "steps": 96,
+        "wall": 2.29
+      },
+      {
+        "gold": "694",
+        "pred": "694",
+        "ok": true,
+        "steps": 144,
+        "wall": 3.39
+      },
+      {
+        "gold": "13",
+        "pred": "12",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.57
+      },
+      {
+        "gold": "18",
+        "pred": "18",
+        "ok": true,
+        "steps": 320,
+        "wall": 7.64
+      },
+      {
+        "gold": "60",
+        "pred": "60",
+        "ok": true,
+        "steps": 224,
+        "wall": 5.45
+      },
+      {
+        "gold": "125",
+        "pred": "221",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.49
+      },
+      {
+        "gold": "230",
+        "pred": "230",
+        "ok": true,
+        "steps": 96,
+        "wall": 2.28
+      },
+      {
+        "gold": "57500",
+        "pred": "57500",
+        "ok": true,
+        "steps": 176,
+        "wall": 4.15
+      },
+      {
+        "gold": "7",
+        "pred": "7",
+        "ok": true,
+        "steps": 112,
+        "wall": 2.63
+      },
+      {
+        "gold": "6",
+        "pred": "4",
+        "ok": false,
+        "steps": 320,
+        "wall": 7.79
+      },
+      {
+        "gold": "15",
+        "pred": "15",
+        "ok": true,
+        "steps": 320,
+        "wall": 7.56
+      },
+      {
+        "gold": "14",
+        "pred": "2",
+        "ok": false,
+        "steps": 162,
+        "wall": 3.77
+      },
+      {
+        "gold": "7",
+        "pred": "7",
+        "ok": true,
+        "steps": 112,
+        "wall": 2.72
+      },
+      {
+        "gold": "8",
+        "pred": "00",
+        "ok": false,
+        "steps": 96,
+        "wall": 2.27
+      },
+      {
+        "gold": "26",
+        "pred": "19.50",
+        "ok": false,
+        "steps": 112,
+        "wall": 2.62
+      },
+      {
+        "gold": "2",
+        "pred": "2",
+        "ok": true,
+        "steps": 112,
+        "wall": 2.91
+      },
+      {
+        "gold": "243",
+        "pred": "243",
+        "ok": true,
+        "steps": 144,
+        "wall": 3.5
+      },
+      {
+        "gold": "16",
+        "pred": "16.00",
+        "ok": false,
+        "steps": 224,
+        "wall": 5.37
+      },
+      {
+        "gold": "25",
+        "pred": "5",
+        "ok": false,
+        "steps": 264,
+        "wall": 6.48
+      },
+      {
+        "gold": "104",
+        "pred": "104",
+        "ok": true,
+        "steps": 209,
+        "wall": 4.88
+      }
+    ]
+  }
+}

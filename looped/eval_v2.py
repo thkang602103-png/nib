@@ -46,7 +46,7 @@ def main():
 
     lengths = [2, 3, 4, 5, 6, 8]
     rng = random.Random(999)  # 학습 스트림(rng 1234)과 분리된 홀드아웃
-    evalset = {L: [gen_problem(rng, L) for _ in range(20)] for L in lengths}
+    evalset = {L: [gen_problem(rng, L) for _ in range(50)] for L in lengths}
 
     base = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.bfloat16, device_map="cuda")
     model = PeftModel.from_pretrained(base, ADAPTER).merge_and_unload()

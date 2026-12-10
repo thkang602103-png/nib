@@ -69,6 +69,35 @@ def gen_problem(rng, length):
     return " ".join(parts), v
 
 
+def gen_errfix(rng, length):
+    """작업된 풀이의 첫 오류 단계 찾기. 무오류면 0. 협상/정제 구조 과제."""
+    v0 = rng.randint(5, 50)
+    v = v0
+    steps = []
+    for _ in range(length):
+        op = rng.choice(["add", "sub", "mul"])
+        if op == "add":
+            x = rng.randint(1, 40); v += x
+            steps.append((f"Add {x}", v))
+        elif op == "sub":
+            hi = min(40, max(1, v - 1))
+            x = rng.randint(1, hi); v -= x
+            steps.append((f"Subtract {x}", v))
+        else:
+            x = rng.randint(2, 5); v *= x
+            steps.append((f"Multiply by {x}", v))
+    correct = rng.random() < 0.5
+    err_step = 0 if correct else rng.randint(1, length)
+    lines = [f"Start with {v0}."]
+    for i, (txt, val) in enumerate(steps, 1):
+        shown = val
+        if i == err_step:
+            shown = val + rng.choice([-3, -2, -1, 1, 2, 3])
+        lines.append(f"Step {i}: {txt} -> {shown}.")
+    lines.append("Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.")
+    return " ".join(lines), err_step
+
+
 def build_example(tok, question, answer):
     msgs = [
         {"role": "system", "content": "Answer with ONLY the final number in exactly this format: 'The answer is <number>'. No explanation, no steps."},
@@ -103,9 +132,18 @@ def main():
     ap.add_argument("--out", default="C:/Users/강/Desktop/agi12/looped/ckpt_v2")
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--final_only", action="store_true")
+    ap.add_argument("--hybrid", action="store_true")
+    ap.add_argument("--no_ckpt", action="store_true")
+    ap.add_argument("--gsm8k", action="store_true")
+    ap.add_argument("--errfix", action="store_true")
     args = ap.parse_args()
 
     rng = random.Random(1234)
+    gsm_pool = None
+    if args.gsm8k:
+        from datasets import load_dataset
+        gsm_pool = [(ex["question"], ex["answer"].split("####")[-1].strip().replace(",", ""))
+                    for ex in load_dataset("openai/gsm8k", "main", split="train")]
     torch.manual_seed(0)
 
     tok = AutoTokenizer.from_pretrained(MODEL)
@@ -122,7 +160,8 @@ def main():
                        target_modules=["q_proj", "k_proj", "v_proj", "o_proj",
                                        "gate_proj", "up_proj", "down_proj"])
     model = get_peft_model(model, lconf)
-    model.gradient_checkpointing_enable()
+    if not args.no_ckpt:
+        model.gradient_checkpointing_enable()
     model.enable_input_require_grads()
     model.train()
     model.print_trainable_parameters()
@@ -139,7 +178,12 @@ def main():
         length = rng.choice([2, 3, 4, 5])
         exs = []
         for _ in range(args.batch):
-            q, ans = gen_problem(rng, length)
+            if args.gsm8k:
+                q, ans = gsm_pool[rng.randrange(len(gsm_pool))]
+            elif args.errfix:
+                q, ans = gen_errfix(rng, length + 1)
+            else:
+                q, ans = gen_problem(rng, length)
             exs.append(build_example(tok, q, ans))
         input_ids, labels, attn = [t.to(DEVICE) for t in collate(exs, tok.pad_token_id)]
 
@@ -159,7 +203,13 @@ def main():
             losses.append(F.cross_entropy(
                 logits.reshape(-1, logits.size(-1)).float(),
                 shift_labels.reshape(-1), ignore_index=-100))
-        loss = losses[-1] if args.final_only else torch.stack(losses).mean()
+        if args.final_only:
+            loss = losses[-1]
+        elif args.hybrid:
+            bnd = torch.stack(losses[:-1]).mean()
+            loss = 0.5 * bnd + 0.5 * losses[-1]
+        else:
+            loss = torch.stack(losses).mean()
 
         loss.backward()
         torch.nn.utils.clip_grad_norm_([q for q in model.parameters() if q.requires_grad], 1.0)

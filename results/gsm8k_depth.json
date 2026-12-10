@@ -1,0 +1,122 @@
+{
+  "T1": {
+    "acc": 0.04,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "30",
+        "ok": false
+      },
+      {
+        "gold": "3",
+        "pred": "5",
+        "ok": false
+      },
+      {
+        "gold": "70000",
+        "pred": "35000",
+        "ok": false
+      },
+      {
+        "gold": "540",
+        "pred": "1800",
+        "ok": false
+      },
+      {
+        "gold": "20",
+        "pred": "30",
+        "ok": false
+      }
+    ]
+  },
+  "T2": {
+    "acc": 0.04,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "80",
+        "ok": false
+      },
+      {
+        "gold": "3",
+        "pred": "6",
+        "ok": false
+      },
+      {
+        "gold": "70000",
+        "pred": "30000",
+        "ok": false
+      },
+      {
+        "gold": "540",
+        "pred": "1800",
+        "ok": false
+      },
+      {
+        "gold": "20",
+        "pred": "30",
+        "ok": false
+      }
+    ]
+  },
+  "T4": {
+    "acc": 0.06,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "24",
+        "ok": false
+      },
+      {
+        "gold": "3",
+        "pred": "6",
+        "ok": false
+      },
+      {
+        "gold": "70000",
+        "pred": "150000",
+        "ok": false
+      },
+      {
+        "gold": "540",
+        "pred": "1800",
+        "ok": false
+      },
+      {
+        "gold": "20",
+        "pred": "30",
+        "ok": false
+      }
+    ]
+  },
+  "T8": {
+    "acc": 0.08,
+    "rows": [
+      {
+        "gold": "18",
+        "pred": "20",
+        "ok": false
+      },
+      {
+        "gold": "3",
+        "pred": "6",
+        "ok": false
+      },
+      {
+        "gold": "70000",
+        "pred": "150000",
+        "ok": false
+      },
+      {
+        "gold": "540",
+        "pred": "1800",
+        "ok": false
+      },
+      {
+        "gold": "20",
+        "pred": "20",
+        "ok": true
+      }
+    ]
+  }
+}

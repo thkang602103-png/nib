@@ -15,3 +15,8 @@ tinylm/ids_cache.npy
 tinylm/ckpt_*/
 tinylm/*_run.log
 tinylm/arms_done.txt
+nib01/episodes_test.jsonl
+tinylm/download.log
+tinylm/tok_train.log
+tinylm/fp16_run.log
+tinylm/bit_run.log

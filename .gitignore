@@ -10,3 +10,8 @@ nib01/*.log
 nib01/episodes.jsonl
 nib01/sleep_lora_v1/
 nib01/night_chain.log
+tinylm/*.txt
+tinylm/ids_cache.npy
+tinylm/ckpt_*/
+tinylm/*_run.log
+tinylm/arms_done.txt

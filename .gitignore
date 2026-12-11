@@ -3,3 +3,7 @@ looped/ckpt*/
 __pycache__/
 *.safetensors
 results/*.jsonl
+LoopRes/
+searxng/
+searxng_src/
+nib01/*.log

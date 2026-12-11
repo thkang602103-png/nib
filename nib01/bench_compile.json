@@ -1,9 +1,9 @@
 {
   "steps": 3,
   "baseline": [
-    10.794885026335397,
-    12.254328599407218
+    11.871136464304971,
+    12.136780924701275
   ],
   "baseline_text_head": "<think>\nOkay, so I need to explain why the sky is blue and then compute 17 times 23. Let me start with the sky. I remember from school that the sky is blue because of something called Rayleigh scatter",
-  "compile_error": "InductorError: InvalidCxxCompiler: Compiler: cl is not found.\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n"
+  "compile_error": "InternalTorchDynamoError: AttributeError: 'SymNodeVariable' object has no attribute 'value'\n\nfrom user code:\n   File \"C:\\Users\\강\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\triton\\runtime\\jit.py\", line 375, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch)."
 }

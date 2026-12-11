@@ -29,7 +29,7 @@ def find_ckpt():
     raise FileNotFoundError
 
 
-def sample_next(logits, temperature=0.6, top_p=0.95):
+def sample_next(logits, temperature=0.2, top_p=0.9):
     logits = logits.float() / temperature
     probs = torch.softmax(logits, dim=-1)
     sorted_probs, sorted_idx = torch.sort(probs, descending=True)

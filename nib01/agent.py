@@ -34,6 +34,7 @@ then you answer: The population of Lyon is about 522,000, so times 3 it is 1,566
 RULES:
 1. NEVER write example text like "your query" or "your code" inside tool tags — write the ACTUAL query or ACTUAL code.
 2. For ANY fact about the real world (specs, dates, news, prices, people), you MUST use <search>first — your memory is unreliable and often wrong. Do not trust your memory for facts.
+2b. Search results MIX similar but different things (e.g. RTX 4070 vs 4070 SUPER vs 4070 Ti SUPER are DIFFERENT products with DIFFERENT specs). Trust only facts that multiple sources agree on, and only for the EXACT thing asked.
 3. For ANY calculation, use <python>print(...)</python> with real numbers — never compute in your head.
 4. Tool format exactly: <search>actual query words</search> or <python>actual python code</python>
 5. When you have all results, give the final answer in the user's language."""
@@ -73,35 +74,64 @@ def fetch_page(url: str) -> str:
         html = urllib.request.urlopen(
             urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=12
         ).read().decode("utf-8", errors="ignore")
-        text = trafilatura.extract(html) or ""
+        text = trafilatura.extract(html, include_tables=True, favor_recall=True) or ""
         return text.strip()
     except Exception:
         return ""
 
 
 def run_search(query: str) -> str:
+    """스니펫 중심 설계: 8개 출처의 스니펫을 주 증거로 (교차 검증 구조),
+    상위 2개 페이지 본문은 보조로 병렬 추출 — 실패해도 스니펫은 살아있음."""
     try:
         url = f"{SEARX}/search?q={urllib.parse.quote_plus(query)}&format=json"
         with urllib.request.urlopen(url, timeout=20) as r:
             data = json.load(r)
     except Exception as e:
         return f"[search error] {e}"
-    results = data.get("results", [])[:4]
+    results = data.get("results", [])
     if not results:
         return "[no results]"
-    chunks = []
-    budget = MAX_SEARCH_CHARS
+
+    # 개체별 재순위화: 쿼리의 숫자/모델명과 다른 모델명이 제목에 있으면 강등
+    import re as _re
+    qtokens = set(_re.findall(r"\d+[a-zA-Z]*|\b\w{4,}\b", query.lower()))
+    def score(r):
+        title = (r.get("title") or "").lower()
+        nums_in_q = set(_re.findall(r"\d{3,}", query.lower()))
+        nums_in_t = set(_re.findall(r"\d{3,}", title))
+        foreign = len(nums_in_t - nums_in_q)  # 쿼리에 없는 숫자(다른 모델)
+        shared = len(qtokens & set(_re.findall(r"\w+", title)))
+        return shared - 3 * foreign
+    results = sorted(results, key=score, reverse=True)
+    # 중복 스니펫 제거
+    seen, dedup = set(), []
     for r in results:
-        if budget <= 0:
-            break
-        title, link = r.get("title", ""), r.get("url", "")
-        snippet = r.get("content", "") or ""
-        body = fetch_page(link)
-        text = body if len(body) > len(snippet) else snippet
-        text = text[: max(0, min(900, budget))]
-        chunks.append(f"[{title}]({link})\n{text}")
-        budget -= len(text)
-    return "\n\n---\n\n".join(chunks) if chunks else "[no results]"
+        key = (r.get("content") or "")[:80]
+        if key not in seen:
+            seen.add(key)
+            dedup.append(r)
+    results = dedup
+
+    # 1) 스니펫 다수결 — 출처별로 번호를 매겨 제시
+    lines = ["Search results (multiple sources — cross-check them, watch for different products/topics being mixed):"]
+    for i, r in enumerate(results[:8], 1):
+        snip = (r.get("content") or "").strip().replace("\n", " ")
+        if snip:
+            lines.append(f"[{i}] {r.get('title','')}: {snip[:250]}")
+
+    # 2) 상위 2개 본문 보조 — 병렬 추출, 짧게
+    from concurrent.futures import ThreadPoolExecutor
+    links = [r.get("url", "") for r in results[:2]]
+    with ThreadPoolExecutor(2) as ex:
+        bodies = list(ex.map(fetch_page, links))
+    budget = 700
+    for r, body in zip(results[:2], bodies):
+        if len(body) > 200 and budget > 0:
+            piece = body[:budget]
+            lines.append(f"\n[detail from {r.get('title','')[:50]}]\n{piece}")
+            budget -= len(piece)
+    return "\n".join(lines)[:MAX_SEARCH_CHARS + 600]
 
 
 # ---------- 생성 루프 ----------

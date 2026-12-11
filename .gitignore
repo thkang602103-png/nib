@@ -7,3 +7,6 @@ LoopRes/
 searxng/
 searxng_src/
 nib01/*.log
+nib01/episodes.jsonl
+nib01/sleep_lora_v1/
+nib01/night_chain.log
